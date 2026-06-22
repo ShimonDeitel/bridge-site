@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bridge — A Bridges Puzzle a Day</title>
+<meta name="description" content="One hand-crafted Hashiwokakero bridges puzzle a day. Connect the islands, match every number, and don't cross. Free daily puzzle; Pro unlocks the archive, an expert puzzle, and more.">
+<style>
+  :root{--ink:#1a1a1c;--sec:#78787f;--blue:#007aff;--bg:#f4f4f7;--card:#fff;--hair:#e2e3e8}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  header{padding:88px 0 56px;text-align:center}
+  .mark{width:96px;height:96px;margin:0 auto 28px;display:block}
+  h1{font-size:44px;font-weight:700;letter-spacing:-.02em}
+  .tag{font-size:21px;color:var(--sec);margin-top:14px}
+  section{padding:44px 0;border-top:1px solid var(--hair)}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--sec);margin-bottom:22px;font-weight:600}
+  .feat{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start}
+  .feat svg{flex:0 0 24px;margin-top:2px}
+  .feat h3{font-size:18px;font-weight:600;margin-bottom:3px}
+  .feat p{color:var(--sec);font-size:16px}
+  .price{background:var(--card);border:1px solid var(--hair);border-radius:18px;padding:28px;text-align:center}
+  .price .amt{font-size:32px;font-weight:700}
+  .price .per{color:var(--sec);font-size:16px;margin-top:4px}
+  .price ul{list-style:none;margin:18px 0 0;text-align:left;display:inline-block}
+  .price li{padding:5px 0 5px 26px;position:relative;color:var(--ink)}
+  .price li:before{content:"";position:absolute;left:0;top:11px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+  footer{padding:48px 0 64px;text-align:center;color:var(--sec);font-size:14px;border-top:1px solid var(--hair)}
+  footer a{color:var(--blue);text-decoration:none;margin:0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="mark" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="22" cy="22" r="9" stroke="#1a1a1c" stroke-width="4.5"/>
+      <circle cx="74" cy="22" r="9" stroke="#1a1a1c" stroke-width="4.5"/>
+      <circle cx="22" cy="74" r="9" stroke="#1a1a1c" stroke-width="4.5"/>
+      <circle cx="74" cy="74" r="9" stroke="#1a1a1c" stroke-width="4.5"/>
+      <path d="M33 19h30M33 25h30" stroke="#007aff" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M33 71h30M33 77h30" stroke="#1a1a1c" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M22 33v30M74 33v30" stroke="#1a1a1c" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+    <h1>Bridge</h1>
+    <p class="tag">A bridges puzzle a day.</p>
+  </header>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="5" cy="5" r="3" stroke="#1a1a1c" stroke-width="2"/><circle cx="19" cy="5" r="3" stroke="#1a1a1c" stroke-width="2"/><path d="M8 4h8M8 6h8" stroke="#007aff" stroke-width="2"/></svg>
+      <div><h3>One puzzle, every morning</h3><p>The same hand-crafted Hashiwokakero puzzle for everyone, each day. A single, satisfying solve.</p></div>
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.5" stroke="#1a1a1c" stroke-width="2"/><circle cx="18" cy="12" r="2.5" stroke="#1a1a1c" stroke-width="2"/><path d="M9 12h6" stroke="#007aff" stroke-width="2"/></svg>
+      <div><h3>Connect the islands</h3><p>Lay single or double bridges between islands so each number is matched and every island is linked.</p></div>
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 3z" stroke="#007aff" stroke-width="2" stroke-linejoin="round"/></svg>
+      <div><h3>Build a streak</h3><p>Solve every day and keep your streak alive. Your stats stay on your device.</p></div>
+    </div>
+    <div class="feat">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a7 7 0 00-7 7c0 3 2 4 2 7h10c0-3 2-4 2-7a7 7 0 00-7-7z" stroke="#1a1a1c" stroke-width="2" stroke-linejoin="round"/><path d="M9 22h6" stroke="#1a1a1c" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><h3>No accounts, no ads, no internet</h3><p>Everything runs on your device. No sign-in, no tracking, nothing leaves your phone.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Bridge Pro</h2>
+    <div class="price">
+      <div class="amt">$0.99 / month</div>
+      <div class="per">Auto-renews monthly until canceled. The daily puzzle is always free.</div>
+      <ul>
+        <li>The full archive of every past puzzle</li>
+        <li>A harder expert puzzle each day</li>
+        <li>Bigger, tougher island boards</li>
+        <li>Hint tokens and board themes</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>One bridges puzzle a day.</p>
+    <p style="margin-top:14px">
+      <a href="privacy.html">Privacy Policy</a> &middot;
+      <a href="terms.html">Terms of Use</a>
+    </p>
+    <p style="margin-top:14px">&copy; 2026 Shimon Deitel</p>
+  </footer>
+</div>
+</body>
+</html>
